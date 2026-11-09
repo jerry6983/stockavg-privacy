@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>股票均價計算器 隱私權政策</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/* Layout: single readable column, plain policy document */
+:root {
+  --bg: #f4f7fa;
+  --surface: #ffffff;
+  --fg: #142030;
+  --muted: #5b6b7e;
+  --line: #dde4ec;
+  --accent: #1c6a9e;
+  --font: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0b1118; --surface: #131c26; --fg: #e6edf4; --muted: #93a3b5; --line: #243142; --accent: #6cb6e6; color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #0b1118; --surface: #131c26; --fg: #e6edf4; --muted: #93a3b5; --line: #243142; --accent: #6cb6e6; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 16px; line-height: 1.75;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 48px;
+}
+main { max-width: 680px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 28px clamp(18px, 5vw, 40px); }
+.eyebrow { color: var(--accent); font-size: 13px; letter-spacing: .08em; font-weight: 500; margin: 0; }
+h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 4px; text-wrap: balance; }
+.meta { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+h2 { font-size: 18px; margin: 28px 0 6px; padding-top: 20px; border-top: 1px solid var(--line); }
+p, li { margin: 0 0 10px; }
+ul { padding-left: 1.3em; margin: 0 0 10px; }
+code { font-size: 14px; background: var(--bg); border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; word-break: break-all; }
+a { color: var(--accent); }
+</style>
+
+</head>
+<body>
+<main>
+  <p class="eyebrow">小本帳 · 股票均價計算器</p>
+  <h1>隱私權政策</h1>
+  <p class="meta">生效日期：2026 年 11 月 8 日 · 適用 App：股票均價計算器（tw.xiaobenzhang.stockavg）</p>
+
+  <p>「股票均價計算器」（以下稱本 App）是一個計算股票加碼後平均成本的工具。我們重視你的隱私，本政策說明本 App 會處理哪些資料、存放在哪裡，以及不會做哪些事。</p>
+
+  <h2>我們不蒐集個人資料</h2>
+  <ul>
+    <li>本 App 不需要註冊或登入，不會要求姓名、電話、電子郵件或任何帳號資訊。</li>
+    <li>本 App 沒有廣告，也沒有使用任何分析、追蹤或當機回報服務。</li>
+    <li>本 App 不會讀取你的聯絡人、相片、位置或其他手機資料。</li>
+    <li>所有均價與損益計算都在你的手機上完成。</li>
+  </ul>
+
+  <h2>網路使用：取得盤後收盤價</h2>
+  <p>為了估算庫存股的損益，本 App 會連線下載公開的盤後收盤行情：</p>
+  <ul>
+    <li>臺灣證券交易所 OpenAPI（<code>openapi.twse.com.tw</code>）</li>
+    <li>證券櫃檯買賣中心 OpenAPI（<code>www.tpex.org.tw</code>）</li>
+  </ul>
+  <p>本 App 下載的是全市場的整份收盤資料，再在手機上找出你的股票，<strong>不會把你的持股代號、張數或成本送出去</strong>。上述網站可能和一般網站一樣記錄連線的 IP 位址等技術資訊，適用各該機構的政策。行情資料依「政府資料開放授權條款－第 1 版」使用。</p>
+
+  <h2>訂閱與付款</h2>
+  <p>本 App 採訂閱制（免費試用後按月收費），訂閱與付款全程由 Google Play 帳款服務處理。我們不會取得你的信用卡、帳戶或付款資料。</p>
+  <p>為了確認你的訂閱是否有效，本 App 會透過 Google Play 帳款服務查詢訂閱狀態，相關資料的處理適用 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。你可以隨時在 Google Play 的「付款和訂閱」中取消或管理訂閱。</p>
+
+  <h2>資料存在你的手機裡</h2>
+  <p>你輸入的計算數字、新增的庫存股（股票代號、股名、成本均價、張數）、試算紀錄與手續費設定，只會儲存在你手機上本 App 的私人儲存空間，不會上傳到我們或任何其他伺服器。</p>
+  <p>使用「備份」功能時，備份檔會存到你自己選擇的位置（例如手機資料夾或 Google 雲端硬碟），我們無法存取。</p>
+  <p>移除本 App，或在系統設定中清除本 App 的資料，就會刪除這些內容。</p>
+
+  <h2>兒童隱私</h2>
+  <p>本 App 不以兒童為對象，也不會蒐集任何人的個人資料。</p>
+
+  <h2>免責聲明</h2>
+  <p>本 App 的計算結果依你輸入的數字產生，僅供參考，不構成任何投資建議。手續費、證券交易稅與損益依你設定的折數及前一交易日收盤價估算，實際金額以券商對帳單為準。</p>
+
+  <h2>政策更新</h2>
+  <p>如果本政策有修改，會更新本頁內容與上方的生效日期。</p>
+
+  <h2>聯絡我們</h2>
+  <p>對本政策有任何問題，請透過本 App 在 Google Play 商店頁面上提供的開發者電子郵件與我們聯絡。</p>
+</main>
+</body>
+</html>
